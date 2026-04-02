@@ -1,0 +1,1 @@
+{"passenger_count": "int64", "trip_distance": "float64", "total_amount": "float64", "fare_amount": "float64", "tip_amount": "float64", "tolls_amount": "float64", "ride_duration": "float64", "vendor_id": "Int64", "pu_location_id": "Int64", "do_location_id": "Int64", "payment_type": "Int64", "tpep_pickup_datetime": "datetime64[ns]"}

@@ -95,6 +95,8 @@ pset-2/
 - Docker y Docker Compose instalados.
 - Clonar el repositorio.
 
+`git clone https://github.com/lbarreno2020-debug/pset-2.git`
+
 ### 2. Configurar variables de entorno
 
 Crear un archivo `.env` en la raíz del proyecto:
