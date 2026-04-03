@@ -1,3 +1,0 @@
-{"operation": "create", "resource": {"type": "pipeline", "uuid": "main_taxi_pipeline"}, "timestamp": 1774809176, "user": 1}
-{"operation": "create", "resource": {"type": "pipeline", "uuid": "cargar_datos_crudos"}, "timestamp": 1774809967, "user": 1}
-{"operation": "create", "resource": {"type": "pipeline", "uuid": "limpiar_datos"}, "timestamp": 1774814094, "user": 1}

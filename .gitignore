@@ -2,5 +2,11 @@
 data-volume/
 data-ui-volume/
 mage-volume/
+.idea/
 __pycache__/
 *.log
+*.csv
+*.parquet
+*.db
+*.sqlite
+.ipynb_checkpoints/
