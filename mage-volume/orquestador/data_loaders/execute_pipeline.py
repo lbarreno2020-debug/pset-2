@@ -17,9 +17,9 @@ def load_data_from_api(*args, **kwargs):
     results = []
     month = None
     try:
-        # solo un ano para ver la terminacion del proceso
+        # solo un ano para ver la terminacion del proceso(como prueba), luego se cambia a 5 meses
         for year in range(2025, 2026):
-            for month in range(1, 13):
+            for month in range(1, 7):
                 trigger_pipeline(
                     'cargar_datos_crudos',
                     variables={'month': month, 'year': year},

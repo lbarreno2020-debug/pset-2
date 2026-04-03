@@ -1,2 +1,6 @@
-/.env
-/data-volume/
+.env
+data-volume/
+data-ui-volume/
+mage-volume/
+__pycache__/
+*.log
